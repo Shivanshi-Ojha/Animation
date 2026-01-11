@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .main{
+            width: 800px;
+            height: 600px;
+            margin: 10px auto;
+            border: 1px solid transparent;
+            position: relative;
+            background: radial-gradient(circle, rgb(248, 159, 174),rgb(134, 53, 53));
+            box-shadow: 15px 20px 20px rgb(119, 61, 71);
+            border-radius: 10px;
+        }
+        .main .name{
+            width: 70px;
+            height: 70px;
+            border: 1px solid transparent;
+            border-radius: 10px;
+            position: absolute;
+            font-size: 30px;
+            color: white;
+            text-align: center;
+            line-height: 70px;
+            background-color: lightcoral;
+        }
+        .s{
+            animation: s 2s forwards ;
+        }
+        .h{
+            animation: h 2s forwards 2s;
+            top: calc(100% - 70px);
+            left: calc(100% - 70px);
+        }
+        .i{
+            animation: i 2s forwards 4s;
+           top: calc(100% - 70px);
+           left: 0;
+        }
+        .v{
+            animation: v 2s forwards 6s;
+           left: calc(100% - 70px);
+           top: 0;
+        }
+        .a{ 
+            animation: a 4s forwards 8s;
+            top: calc(50% - 35px);
+            left: 0;
+        }
+        .n{
+            animation: n 2s forwards 12s;
+            top: 0;
+            left: calc(50% - 35px);
+        }
+        .s1{
+            animation: s1 4s forwards 14s;
+            top: calc(50% - 35px);
+            left: calc(100% - 70px);
+        }
+        .h1{
+            animation: h1 4s forwards 16s;
+            top: calc(18%);
+            left: 70%;
+        }
+        .i1{ 
+            animation: i1 4s forwards 20s;
+            top: 70%;
+            left: 30%;
+        }
+        
+        @keyframes s{
+            0%{
+               top: 0;
+               left: 0;
+            }
+            50%{
+               top: 0;
+               left: 20%;
+            }
+            100%{
+               top: 30%;
+               left: 20%;
+            }
+        }
+        @keyframes h{
+           0%{
+            top: calc(100% - 70px);
+            left: calc(100% - 70px);
+           }
+           50%{
+            top: calc(70% - 70px);
+            left: calc(100% - 70px);
+           }
+           75%{
+            top: calc(70% - 70px);
+            left: calc(30%);
+           }
+           100%{
+             top:calc(30%);
+             left: 31%;
+           }
+        }
+        @keyframes i{
+            0%{
+           top: calc(100% - 70px);
+           left: 0;
+            }
+            50%{
+              left: 0;
+              top: calc(70% - 70px);
+            }
+            75%{
+                top: calc(69% - 70px);
+                left: calc(45%);
+            }
+            100%{
+               left: calc(43%);
+               top: 30%;
+            }
+        }
+        @keyframes v{
+            0%{
+            left: calc(100% - 70px);
+           top: 0;
+            }
+            50%{
+                top: 0;
+                left: 55%;
+            }
+            100%{
+                top: 30%;
+               left: 55%;
+            }
+        }
+        @keyframes a{
+            0%{
+                top: calc(50%);
+                left: 0;
+            }
+            50%{
+                top: calc(50%);
+                left: calc(70%  - 35px);
+            }
+            100%{
+                top: calc(30%);
+                left: calc(70% - 35px);
+            }
+        }
+        @keyframes n{
+            0%{
+              top: 0;
+              left: 50%;
+            }
+            50%{
+              top: 0;
+              left: calc(90% - 35px);
+            }
+            75%{
+             top: 30%;
+             left: calc(90% - 35px);
+            }
+            100%{
+               top: 30%;
+               left: calc(82% - 35px);
+            }
+        }
+        @keyframes s1{
+            0%{
+            top: calc(50% );
+            left: calc(100% - 70px);
+            }
+            50%{
+             top: 48%;
+             left: 35%;
+            }
+             100%{
+            top: calc(48% );
+            left: 35%;
+            } 
+        }
+         @keyframes h1{
+            0%{
+            top: calc(18%);
+            left: 70%;
+            }
+            50%{
+            top: calc(18%);
+            left:calc(100% - 70px) ;
+            }
+            75%{
+            top: calc(48%);
+            left: calc(100% - 70px);
+            }
+            100%{
+            top: 48%;
+            left: 46.9%;
+            }
+        } 
+        @keyframes i1{
+            0%{
+            top: 70%;
+            left: 30%;
+            }
+            50%{
+            top: 70%;
+            left: 59%;
+            }
+            100%{
+            top: calc(55%  - 40px);
+            left: calc(59% );
+            }
+        } 
+    </style>
+</head>
+<body>
+    <div class="main">
+        <div class="name s">S</div>
+		<div class="name h">H</div>
+		<div class="name i">I</div>
+		<div class="name v">V</div>
+		<div class="name a">A</div>
+		<div class="name n">N</div>
+		<div class="name s1">S</div>
+		<div class="name h1">H</div>
+		<div class="name i1">I</div>
+    </div>
+</body>
+</html>
